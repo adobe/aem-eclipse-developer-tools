@@ -73,7 +73,7 @@ jobs:
            target/checkout/com.adobe.granite.ide.p2update/target/repository/
     
     - name: Upload Pages artifact
-      uses: actions/upload-pages-artifact@v4
+      uses: actions/upload-pages-artifact@v5
       with:
         path: target/checkout/com.adobe.granite.ide.p2update/target/repository/
     
